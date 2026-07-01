@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore | Cart</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h1>⚡ TechStore</h1>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="cart.html">Cart 🛒</a></li>
+        </ul>
+    </nav>
+
+    <h1 class="section-title">Your Shopping Cart 🛒</h1>
+
+    <div class="cart" id="cartItems"></div>
+
+    <h2 id="totalPrice">Total: ₹0</h2>
+
+    <div class="cart-buttons">
+
+        <button class="checkout" onclick="placeOrder()">
+            Proceed to Checkout
+        </button>
+
+        <button class="clear-btn" onclick="clearCart()">
+            Clear Cart
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

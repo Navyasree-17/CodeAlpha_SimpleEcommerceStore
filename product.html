@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h1>TechStore</h1>
+</nav>
+
+<div class="product-page" id="productBox">
+
+</div>
+
+<script>
+
+fetch("http://localhost:5000/api/products")
+.then(response => response.json())
+.then(products=>{
+
+    const params=new URLSearchParams(window.location.search);
+
+    const id=params.get("id");
+
+    const product=products[id];
+
+    document.getElementById("productBox").innerHTML=`
+
+        <img src="${product.image}" width="300">
+
+        <h1>${product.name}</h1>
+
+        <h2>₹${product.price}</h2>
+
+        <p>${product.description}</p>
+
+        <button onclick="addToCart('${product.name}',${product.price})">
+            Add To Cart
+        </button>
+
+    `;
+});
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
